@@ -13,6 +13,8 @@ Recommended Useful Flags for httpx
 
 cat subs.txt | httpx -silent -status-code -title -tech-detect -follow-redirects -o alive.txt
 
+httpx -l sort.txt > alive.txt
+
 -status-code / -sc → shows HTTP status (200, 301, 403, etc.)
 -title → page title
 -tech-detect / -td → detects technologies
